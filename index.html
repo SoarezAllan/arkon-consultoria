@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARKON Consultoria | Estratégia, Processos, Marketing e Tecnologia</title>
+  <meta name="description" content="Arkon Consultoria: consultoria empresarial em Recife, Pernambuco, com foco em estratégia, processos, marketing e tecnologia para impulsionar negócios com clareza e método.">
+  <meta name="theme-color" content="#0A2C3F">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <!-- Barra nativa de progresso de leitura (scroll-driven CSS + fallback JS) -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Definições SVG compartilhadas da marca ARKON -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="arkon-grad-light" x1="0%" y1="50%" x2="100%" y2="50%">
+        <stop offset="0%" stop-color="#0A2C3F"/>
+        <stop offset="34%" stop-color="#0D5B6E"/>
+        <stop offset="56%" stop-color="#149FA0"/>
+        <stop offset="76%" stop-color="#768768"/>
+        <stop offset="100%" stop-color="#B87333"/>
+      </linearGradient>
+      <linearGradient id="arkon-grad-dark" x1="0%" y1="50%" x2="100%" y2="50%">
+        <stop offset="0%" stop-color="#6AC4CC"/>
+        <stop offset="28%" stop-color="#D7F1F3"/>
+        <stop offset="56%" stop-color="#149FA0"/>
+        <stop offset="78%" stop-color="#9A8250"/>
+        <stop offset="100%" stop-color="#C9823E"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- Cabeçalho institucional fixo -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand-link" aria-label="Arkon Consultoria, Página inicial">
+        <svg class="brand-wordmark" viewBox="0 0 256 48" width="136" height="26" role="img" aria-label="ARKON">
+          <path class="logo-arko" fill-rule="evenodd" d="M2 44 L19.8 4 H26.2 L44 44 H37.8 L33.4 33.8 H12.6 L8.2 44 Z M14.9 28.4 H31.1 L23 9.8 Z"/>
+          <path class="logo-arko" fill-rule="evenodd" d="M56 4 H77.5 C87.8 4 93.2 9.2 93.2 16.8 C93.2 22.8 89.6 27.2 82.8 28.6 L94.2 44 H87.1 L76.6 29.4 H61.8 V44 H56 Z M61.8 9.4 V24.2 H77.2 C83.8 24.2 87.3 21.4 87.3 16.8 C87.3 12.1 83.8 9.4 77.2 9.4 Z"/>
+          <path class="logo-arko" d="M108 4 H113.8 V44 H108 Z M115.2 24 L138.2 4 H146.2 L123.2 24 L147.2 44 H139.0 L115.2 24 Z"/>
+          <path class="logo-arko" fill-rule="evenodd" d="M178 3.5 A21 20.5 0 1 0 178 44.5 A21 20.5 0 1 0 178 3.5 Z M178 9 A15.4 15 0 1 1 178 39 A15.4 15 0 1 1 178 9 Z"/>
+          <path class="logo-n" d="M214 4 H220.4 L247.8 34.4 V4 H253.6 V44 H247.4 L219.8 13.4 V44 H214 Z"/>
+        </svg>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">Consultoria</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="#tese">Visão</a>
+        <a href="#atuacao">Atuação</a>
+        <a href="#simulador">Diagnóstico</a>
+        <a href="#cenarios">Soluções</a>
+        <a href="#metodo">Método</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contato" class="btn btn-header">
+          <span>Agendar Reunião</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+            <path d="M2.5 11.5L11.5 2.5M11.5 2.5H4.5M11.5 2.5V9.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+          </svg>
+        </a>
+        <button type="button" class="menu-toggle" id="open-mobile-nav" aria-label="Abrir menu de navegação" aria-controls="mobile-nav-dialog" aria-expanded="false">
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu mobile em <dialog> nativo -->
+  <dialog id="mobile-nav-dialog" class="mobile-drawer" closedby="any" aria-labelledby="mobile-nav-title">
+    <div class="drawer-header">
+      <h1 id="mobile-nav-title" class="visually-hidden">Menu de navegação Arkon Consultoria</h1>
+      <svg class="brand-wordmark brand-wordmark--dark" viewBox="0 0 256 48" width="124" height="24" role="img" aria-label="ARKON">
+        <path fill="#FFFFFF" fill-rule="evenodd" d="M2 44 L19.8 4 H26.2 L44 44 H37.8 L33.4 33.8 H12.6 L8.2 44 Z M14.9 28.4 H31.1 L23 9.8 Z"/>
+        <path fill="#FFFFFF" fill-rule="evenodd" d="M56 4 H77.5 C87.8 4 93.2 9.2 93.2 16.8 C93.2 22.8 89.6 27.2 82.8 28.6 L94.2 44 H87.1 L76.6 29.4 H61.8 V44 H56 Z M61.8 9.4 V24.2 H77.2 C83.8 24.2 87.3 21.4 87.3 16.8 C87.3 12.1 83.8 9.4 77.2 9.4 Z"/>
+        <path fill="#FFFFFF" d="M108 4 H113.8 V44 H108 Z M115.2 24 L138.2 4 H146.2 L123.2 24 L147.2 44 H139.0 L115.2 24 Z"/>
+        <path fill="#FFFFFF" fill-rule="evenodd" d="M178 3.5 A21 20.5 0 1 0 178 44.5 A21 20.5 0 1 0 178 3.5 Z M178 9 A15.4 15 0 1 1 178 39 A15.4 15 0 1 1 178 9 Z"/>
+        <path fill="#B87333" d="M214 4 H220.4 L247.8 34.4 V4 H253.6 V44 H247.4 L219.8 13.4 V44 H214 Z"/>
+      </svg>
+      <form method="dialog">
+        <button type="submit" class="icon-close" aria-label="Fechar menu" autofocus>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+    <nav class="drawer-links" aria-label="Navegação mobile">
+      <a href="#tese" data-drawer-link><span class="idx">01</span> Nossa Visão</a>
+      <a href="#atuacao" data-drawer-link><span class="idx">02</span> Áreas de Atuação</a>
+      <a href="#simulador" data-drawer-link><span class="idx">03</span> Radar de Diagnóstico</a>
+      <a href="#cenarios" data-drawer-link><span class="idx">04</span> Cenários &amp; Soluções</a>
+      <a href="#metodo" data-drawer-link><span class="idx">05</span> Como Trabalhamos</a>
+      <a href="#contato" data-drawer-link><span class="idx">06</span> Contato</a>
+    </nav>
+    <div class="drawer-footer">
+      <p class="eyebrow">RECIFE, PERNAMBUCO, BRASIL</p>
+      <a href="mailto:arkon.consultoria.oficial@gmail.com" class="drawer-mail">arkon.consultoria.oficial@gmail.com</a>
+      <a href="https://wa.me/5581998370961" target="_blank" rel="noopener noreferrer" class="drawer-phone">(81) 99837-0961</a>
+    </div>
+  </dialog>
+
+  <main id="conteudo-principal">
+    <!-- =====================================================
+         HERO — CAPA COM PADRÃO GRÁFICO INTERATIVO
+         ===================================================== -->
+    <section class="hero" id="topo" aria-label="Apresentação Arkon Consultoria">
+      <!-- Canvas paramétrico interativo inspirado no Padrão Gráfico da identidade -->
+      <canvas id="hero-weave" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <!-- Linhas estruturais sutis de grid -->
+      <div class="hero-grid-overlay" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-topbar">
+          <p class="hero-tagline">
+            <span class="dot dot--teal" aria-hidden="true"></span>
+            <span>ESTRATÉGIA</span>
+            <span class="sep" aria-hidden="true">&bull;</span>
+            <span>PROCESSOS</span>
+            <span class="sep" aria-hidden="true">&bull;</span>
+            <span>MARKETING</span>
+            <span class="sep" aria-hidden="true">&bull;</span>
+            <span>TECNOLOGIA</span>
+          </p>
+          <p class="hero-location">
+            <span>CONSULTORIA EMPRESARIAL</span>
+            <span class="hero-location-divider" aria-hidden="true">|</span>
+            <span>RECIFE, PE</span>
+          </p>
+        </div>
+
+        <div class="hero-main">
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              Decisões que transformam negócios exigem <span class="title-emphasis">direção</span>, não improviso.
+            </h1>
+            <p class="hero-lead">
+              Apoiamos empresas na estruturação de estratégia, processos, marketing, tecnologia e inteligência artificial, conectando visão de negócio e execução prática para destravar crescimento consistente.
+            </p>
+            <div class="hero-cta-group">
+              <a href="#contato" class="btn btn-primary">
+                <span>Agendar Reunião</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                </svg>
+              </a>
+              <a href="#simulador" class="btn btn-ghost">
+                <span>Fazer Diagnóstico Rápido</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-aside" aria-label="Diferenciais da Arkon Consultoria">
+            <div class="hero-stat-card">
+              <span class="stat-code">ATUAÇÃO // 360°</span>
+              <p class="stat-figure">Sob Medida</p>
+              <p class="stat-caption">Consultoria empresarial desenhada para a realidade, o ritmo e as metas do seu negócio, sem fórmulas prontas.</p>
+            </div>
+            <div class="hero-stat-row">
+              <div>
+                <span class="mini-label">Sede</span>
+                <strong>Recife, PE</strong>
+              </div>
+              <div>
+                <span class="mini-label">Atendimento</span>
+                <strong>Brasil &amp; Remoto</strong>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Barra interativa do gráfico paramétrico na capa + controle WCAG de pausa -->
+        <div class="hero-controls">
+          <div class="weave-modes" role="group" aria-label="Modo do gráfico interativo da capa">
+            <span class="controls-label">Padrão Gráfico</span>
+            <button type="button" class="mode-btn is-active" data-weave-mode="flow" aria-pressed="true">
+              <span class="mode-num">01</span> Fluxo Estratégico
+            </button>
+            <button type="button" class="mode-btn" data-weave-mode="mesh" aria-pressed="false">
+              <span class="mode-num">02</span> Rede Integrada
+            </button>
+            <button type="button" class="mode-btn" data-weave-mode="converge" aria-pressed="false">
+              <span class="mode-num">03</span> Convergência
+            </button>
+          </div>
+
+          <div class="hero-controls-right">
+            <span class="cursor-hint" aria-hidden="true">Mova o cursor sobre a malha</span>
+            <button type="button" class="pause-btn" id="toggle-weave-motion">
+              <svg class="icon-pause" width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
+                <rect x="2" y="1.5" width="2.8" height="9"/>
+                <rect x="7.2" y="1.5" width="2.8" height="9"/>
+              </svg>
+              <span id="toggle-weave-label">Pausar animação</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SEÇÃO 01 — NOSSA VISÃO / MANIFESTO EDITORIAL
+         ===================================================== -->
+    <section class="section section--alabaster" id="tese" aria-labelledby="tese-heading">
+      <div class="container">
+        <div class="section-header-rule">
+          <span class="section-index">01 / NOSSA VISÃO</span>
+          <span class="section-meta">CLAREZA ANTES DA VELOCIDADE</span>
+        </div>
+
+        <div class="tese-grid">
+          <div class="tese-visual-col reveal">
+            <h2 id="tese-heading" class="section-title">
+              Empresas não travam por falta de esforço. Travam por <span class="text-copper">desalinhamento</span>.
+            </h2>
+
+            <!-- Painel interativo animado em Canvas HiDPI (Matriz Arkon) -->
+            <div class="brand-matrix-card brand-matrix-card--live" id="matrix-stage" aria-label="Sistema dinâmico das quatro frentes integradas da Arkon">
+              <div class="matrix-card-top">
+                <span class="matrix-code"><i class="dot dot--teal" aria-hidden="true"></i> MATRIZ ARKON // ATIVA</span>
+                <span class="matrix-tag">ESTRATÉGIA &bull; PROCESSOS &bull; MARKETING &bull; IA</span>
+              </div>
+
+              <div class="matrix-canvas-wrap">
+                <canvas id="matrix-canvas" class="matrix-canvas" aria-hidden="true"></canvas>
+              </div>
+
+              <div class="matrix-interactive-bar">
+                <div class="matrix-node-pills" role="group" aria-label="Explorar frentes integradas">
+                  <button type="button" class="matrix-pill is-active" data-matrix-node="0" aria-pressed="true">01 Estratégia</button>
+                  <button type="button" class="matrix-pill" data-matrix-node="1" aria-pressed="false">02 Processos</button>
+                  <button type="button" class="matrix-pill" data-matrix-node="2" aria-pressed="false">03 Marketing</button>
+                  <button type="button" class="matrix-pill" data-matrix-node="3" aria-pressed="false">04 Tech &amp; IA</button>
+                </div>
+                <p class="matrix-live-caption" id="matrix-live-caption">
+                  Direção, prioridades e metas orientando cada investimento do negócio.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tese-content-col">
+            <div class="editorial-prose reveal">
+              <p class="prose-lead">
+                Boas ideias se perdem quando a rotina não acompanha o plano, o marketing não conversa com a operação e a tecnologia vira um custo sem retorno.
+              </p>
+              <p>
+                A <strong>Arkon Consultoria</strong> atua justamente nessa conexão: ajudamos empresários e lideranças a organizar a casa, definir prioridades claras e integrar estratégia, processos, marketing, tecnologia e inteligência artificial aplicada em um plano simples de executar.
+              </p>
+              <p>
+                Trabalhamos de forma próxima, transparente e personalizada. Sem jargões desnecessários, sem apresentações que ficam na gaveta e com foco total no que realmente faz o negócio evoluir no dia a dia.
+              </p>
+            </div>
+
+            <div class="principles-list reveal">
+              <article class="principle-item">
+                <span class="principle-num">I</span>
+                <div>
+                  <h3>Clareza nas prioridades</h3>
+                  <p>Organizamos metas, indicadores e decisões para que a liderança saiba exatamente onde concentrar energia e recursos.</p>
+                </div>
+              </article>
+              <article class="principle-item">
+                <span class="principle-num">II</span>
+                <div>
+                  <h3>Processos que funcionam na prática</h3>
+                  <p>Desenhamos rotinas enxutas e claras antes de adicionar ferramentas, reduzindo retrabalho e gargalos entre equipes.</p>
+                </div>
+              </article>
+              <article class="principle-item">
+                <span class="principle-num">III</span>
+                <div>
+                  <h3>Autonomia para a sua equipe</h3>
+                  <p>Cada entrega é construída junto ao time interno para que a empresa ganhe velocidade e independência contínua.</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="metrics-strip reveal" aria-label="Pilares de compromisso da Arkon">
+              <div class="metric-cell">
+                <span class="metric-val">01</span>
+                <span class="metric-label"><strong>Visão Integrada:</strong> Estratégia, processos, marketing e tecnologia falando a mesma língua.</span>
+              </div>
+              <div class="metric-cell">
+                <span class="metric-val">02</span>
+                <span class="metric-label"><strong>Atuação Próxima:</strong> Acompanhamento direto com quem decide e executa na empresa.</span>
+              </div>
+              <div class="metric-cell">
+                <span class="metric-val">03</span>
+                <span class="metric-label"><strong>Foco Prático:</strong> Planos objetivos, aplicáveis e medidos por resultados reais.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SEÇÃO 02 — ATUAÇÃO INTERATIVA (4 FRENTES EMPRESARIAIS)
+         ===================================================== -->
+    <section class="section section--white" id="atuacao" aria-labelledby="atuacao-heading">
+      <div class="container">
+        <div class="section-header-rule">
+          <span class="section-index">02 / ÁREAS DE ATUAÇÃO</span>
+          <span class="section-meta">ESTRATÉGIA &bull; PROCESSOS &bull; MARKETING &bull; TECNOLOGIA</span>
+        </div>
+
+        <div class="section-intro-split reveal">
+          <h2 id="atuacao-heading" class="section-title">
+            Quatro frentes complementares para estruturar e acelerar o seu negócio.
+          </h2>
+          <p class="section-sub">
+            Selecione cada área para conhecer o escopo de atuação, as entregas práticas e como conectamos cada frente ao dia a dia da empresa.
+          </p>
+        </div>
+
+        <!-- Tabs interativas dos 4 pilares -->
+        <div class="pillars-shell reveal">
+          <div class="pillars-tabs pillars-tabs--4" role="tablist" aria-label="Áreas de atuação da Arkon">
+            <button
+              type="button"
+              class="pillar-tab is-active"
+              role="tab"
+              id="tab-estrategia"
+              aria-selected="true"
+              aria-controls="panel-estrategia"
+              data-pillar="estrategia"
+            >
+              <span class="tab-index">01</span>
+              <span class="tab-title">Estratégia</span>
+              <span class="tab-desc">Direcionamento, metas e expansão</span>
+            </button>
+
+            <button
+              type="button"
+              class="pillar-tab"
+              role="tab"
+              id="tab-processos"
+              aria-selected="false"
+              aria-controls="panel-processos"
+              tabindex="-1"
+              data-pillar="processos"
+            >
+              <span class="tab-index">02</span>
+              <span class="tab-title">Processos</span>
+              <span class="tab-desc">Organização, fluxos e eficiência</span>
+            </button>
+
+            <button
+              type="button"
+              class="pillar-tab"
+              role="tab"
+              id="tab-marketing"
+              aria-selected="false"
+              aria-controls="panel-marketing"
+              tabindex="-1"
+              data-pillar="marketing"
+            >
+              <span class="tab-index">03</span>
+              <span class="tab-title">Marketing</span>
+              <span class="tab-desc">Posicionamento, marca e aquisição</span>
+            </button>
+
+            <button
+              type="button"
+              class="pillar-tab"
+              role="tab"
+              id="tab-tecnologia"
+              aria-selected="false"
+              aria-controls="panel-tecnologia"
+              tabindex="-1"
+              data-pillar="tecnologia"
+            >
+              <span class="tab-index">04</span>
+              <span class="tab-title">Tecnologia &amp; IA</span>
+              <span class="tab-desc">Automação, sistemas e IA prática</span>
+            </button>
+          </div>
+
+          <div class="pillars-stage">
+            <!-- Painel 1: Estratégia -->
+            <div class="pillar-panel is-active" role="tabpanel" id="panel-estrategia" aria-labelledby="tab-estrategia">
+              <div class="panel-content">
+                <div class="panel-eyebrow">FRENTE 01 // ESTRATÉGIA &amp; LIDERANÇA</div>
+                <h3>Direção clara para crescer com previsibilidade e foco</h3>
+                <p>
+                  Apoiamos sócios e gestores na definição de metas, revisão do modelo de negócio, precificação e organização de prioridades, tirando o planejamento do papel e levando para a rotina de decisão.
+                </p>
+
+                <div class="deliverables-grid">
+                  <div class="deliverable">
+                    <span class="deliv-dot" aria-hidden="true"></span>
+                    <div>
+                      <strong>Planejamento Estratégico Aplicado</strong>
+                      <span>Metas trimestrais claras, planos de ação e definição de responsáveis.</span>
+                    </div>
+                  </div>
+                  <div class="deliverable">
+                    <span class="deliv-dot" aria-hidden="true"></span>
+                    <div>
+                      <strong>Modelo de Negócio &amp; Portfólio</strong>
+                      <span>Revisão de oferta, margem por serviço/produto e oportunidades de receita.</span>
+                    </div>
+                  </div>
+                  <div class="deliverable">
+                    <span class="deliv-dot" aria-hidden="true"></span>
+                    <div>
+                      <strong>Indicadores de Gestão (KPIs)</strong>
+                      <span>Definição dos números essenciais para acompanhar saúde financeira e comercial.</span>
+                    </div>
+                  </div>
+                  <div class="deliverable">
+                    <span class="deliv-dot" aria-hidden="true"></span>
+                    <div>
+                      <strong>Apoio à Liderança &amp; Tomada de Decisão</strong>
+                      <span>Reuniões periódicas de acompanhamento e alinhamento entre sócios e gestores.</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="panel-meta-row">
+                  <div><span>Formato</span><strong>Projeto ou acompanhamento</strong></div>
+                  <div><span>Público</span><strong>Sócios, Diretores e Gestores</strong></div>
+                  <a href="#contato" class="text-link" data-prefill-pillar="Estratégia Empresarial">Conversar sobre esta frente &rarr;</a>
+                </div>
+              </div>
+
+              <div class="panel-schematic" aria-hidden="true">
+                <svg viewBox="0 0 360 360" fill="none" class="schematic-svg">
+                  <rect x="20" y="20" width="320" height="320" stroke="rgba(255,255,255,0.1)"/>
+                  <line x1="20" y1="180" x2="340" y2="180" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 4"/>
+                  <line x1="180" y1="20" x2="180" y2="340" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 4"/>
+                  <circle cx="180" cy="180" r="118" stroke="rgba(20,159,160,0.35)" stroke-width="1"/>
+                  <circle cx="180" cy="180" r="76" stroke="rgba(184,115,51,0.45)" stroke-width="1"/>
+                  <path class="schematic-path" d="M52 274 C104 260, 132 190, 180 156 C228 122, 266 108, 312 72" stroke="#149FA0" stroke-width="2"/>
+                  <path class="schematic-path schematic-path--delay" d="M52 296 C118 278, 152 232, 198 188 C244 144, 282 132, 312 106" stroke="#B87333" stroke-width="1.6"/>
+                  <circle cx="180" cy="156" r="5" fill="#149FA0"/>
+                  <circle cx="312" cy="72" r="5" fill="#B87333"/>
+                  <text x="32" y="44" fill="rgba(230,231,232,0.55)" font-size="10" font-family="Inter, sans-serif" letter-spacing="1.6">DIREÇÃO &amp; CRESCIMENTO</text>
+                  <text x="32" y="328" fill="rgba(230,231,232,0.45)" font-size="10" font-family="Inter, sans-serif" letter-spacing="1.4">DIAGNÓSTICO &rarr; PLANO DE EXPANSÃO</text>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Painel 2: Processos -->
+            <div class="pillar-panel" role="tabpanel" id="panel-processos" aria-labelledby="tab-processos" hidden>
+              <div class="panel-content">
+                <div class="panel-eyebrow">FRENTE 02 // PROCESSOS &amp; GESTÃO</div>
+                <h3>Rotinas organizadas para eliminar gargalos e ganhar escala</h3>
+                <p>
+                  Mapeamos e redesenhamos fluxos internos para reduzir dependência de pessoas específicas, cortar retrabalho e criar uma operação organizada, previsível e pronta para crescer.
+                </p>
+
+                <div class="deliverables-grid">
+                  <div class="deliverable">
+                    <span class="deliv-dot deliv-dot--copper" aria-hidden="true"></span>
+                    <div>
+                      <strong>Mapeamento &amp; Redesenho de Fluxos</strong>
+                      <span>Padronização de vendas, atendimento, entregas, financeiro e compras.</span>
+                    </div>
+                  </div>
+                  <div class="deliverable">
+                    <span class="deliv-dot deliv-dot--copper" aria-hidden="true"></span>
+                    <div>
+                      <strong>Papéis, Responsabilidades &amp; Rotinas</strong>
+                      <span>Clareza sobre quem faz o quê, prazos internos e pontos de controle.</span>
+                    </div>
+                  </div>
+                  <div class="deliverable">
+                    <span class="deliv-dot deliv-dot--copper" aria-hidden="true"></span>
+                    <div>
+                      <strong>Ritmo de Gestão &amp; Metas</strong>
+                      <span>Rituais semanais e mensais objetivos para acompanhar execução sem burocracia.</span>
+                    </div>
+                  </div>
+                  <div class="deliverable">
+                    <span class="deliv-dot deliv-dot--copper" aria-hidden="true"></span>
+                    <div>
+                      <strong>Playbooks &amp; Padronização</strong>
+                      <span>Documentação prática para facilitar treinamentos e entrada de novos profissionais.</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="panel-meta-row">
+                  <div><span>Formato</span><strong>Imersão + implantação guiada</strong></div>
+                  <div><span>Público</span><strong>Lideranças &amp; Equipes Operacionais</strong></div>
+                  <a href="#contato" class="text-link" data-prefill-pillar="Processos & Gestão">Conversar sobre esta frente &rarr;</a>
+                </div>
+              </div>
+
+              <div class="panel-schematic" aria-hidden="true">
+                <svg viewBox="0 0 360 360" fill="none" class="schematic-svg">
+                  <rect x="20" y="20" width="320" height="320" stroke="rgba(255,255,255,0.1)"/>
+                  <rect x="54" y="76" width="252" height="44" stroke="rgba(20,159,160,0.65)" stroke-width="1.2"/>
+                  <rect x="54" y="154" width="114" height="52" stroke="rgba(184,115,51,0.75)" stroke-width="1.2"/>
+                  <rect x="192" y="154" width="114" height="52" stroke="rgba(255,255,255,0.35)" stroke-width="1.2"/>
+                  <rect x="54" y="242" width="252" height="44" stroke="rgba(20,159,160,0.45)" stroke-width="1.2"/>
+                  <path class="schematic-path" d="M180 120 V138 H111 V154 M180 138 H249 V154 M111 206 V242 M249 206 V242" stroke="#B87333" stroke-width="1.6"/>
+                  <circle cx="111" cy="154" r="4" fill="#B87333"/>
+                  <circle cx="249" cy="154" r="4" fill="#149FA0"/>
+                  <text x="68" y="102" fill="#E6E7E8" font-size="10" font-family="Inter, sans-serif" letter-spacing="1.4">PLANEJAMENTO &amp; METAS</text>
+                  <text x="68" y="184" fill="#E6E7E8" font-size="9.5" font-family="Inter, sans-serif" letter-spacing="1.2">FLUXOS</text>
+                  <text x="206" y="184" fill="#E6E7E8" font-size="9.5" font-family="Inter, sans-serif" letter-spacing="1.2">EQUIPES</text>
+                  <text x="68" y="268" fill="#149FA0" font-size="10" font-family="Inter, sans-serif" letter-spacing="1.4">EXECUÇÃO &amp; MELHORIA CONTÍNUA</text>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Painel 3: Marketing -->
+            <div class="pillar-panel" role="tabpanel" id="panel-marketing" aria-labelledby="tab-marketing" hidden>
+              <div class="panel-content">
+                <div class="panel-eyebrow">FRENTE 03 // MARKETING &amp; POSICIONAMENTO</div>
+                <h3>Posicionamento forte e aquisição alinhada ao comercial</h3>
+                <p>
+                  Estruturamos a presença de marca, a proposta de valor e os canais de aquisição para que o marketing deixe de ser apenas visibilidade e passe a gerar oportunidades qualificadas de negócio.
+                </p>
+
+                <div class="deliverables-grid">
+                  <div class="deliverable">
+                    <span class="deliv-dot" aria-hidden="true"></span>
+                    <div>
+                      <strong>Posicionamento &amp; Proposta de Valor</strong>
+                      <span>Clareza sobre público ideal, diferenciais competitivos e narrativa da marca.</span>
+                    </div>
+                  </div>
+                  <div class="deliverable">
+                    <span class="deliv-dot" aria-hidden="true"></span>
+                    <div>
+                      <strong>Estratégia Digital &amp; Canais</strong>
+                      <span>Planejamento integrado de conteúdo, campanhas e presença institucional.</span>
+                    </div>
+                  </div>
+                  <div class="deliverable">
+                    <span class="deliv-dot" aria-hidden="true"></span>
+                    <div>
+                      <strong>Funil Comercial &amp; Conversão</strong>
+                      <span>Alinhamento entre geração de demanda, atendimento e fechamento de vendas.</span>
+                    </div>
+                  </div>
+                  <div class="deliverable">
+                    <span class="deliv-dot" aria-hidden="true"></span>
+                    <div>
+                      <strong>Métricas de Aquisição &amp; Retorno</strong>
+                      <span>Acompanhamento prático de custo de aquisição, conversão e retenção.</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="panel-meta-row">
+                  <div><span>Formato</span><strong>Diagnóstico + plano de ação</strong></div>
+                  <div><span>Público</span><strong>Marketing, Comercial &amp; Sócios</strong></div>
+                  <a href="#contato" class="text-link" data-prefill-pillar="Marketing & Posicionamento">Conversar sobre esta frente &rarr;</a>
+                </div>
+              </div>
+
+              <div class="panel-schematic" aria-hidden="true">
+                <svg viewBox="0 0 360 360" fill="none" class="schematic-svg">
+                  <rect x="20" y="20" width="320" height="320" stroke="rgba(255,255,255,0.1)"/>
+                  <circle cx="180" cy="176" r="112" stroke="rgba(184,115,51,0.35)" stroke-dasharray="4 4"/>
+                  <circle cx="180" cy="176" r="74" stroke="rgba(20,159,160,0.55)"/>
+                  <circle cx="180" cy="176" r="34" stroke="rgba(230,231,232,0.75)"/>
+                  <path class="schematic-path" d="M56 106 L180 176 L304 114 M180 176 L262 276" stroke="#149FA0" stroke-width="1.6"/>
+                  <circle cx="56" cy="106" r="4.5" fill="#B87333"/>
+                  <circle cx="304" cy="114" r="4.5" fill="#149FA0"/>
+                  <circle cx="262" cy="276" r="4.5" fill="#B87333"/>
+                  <circle cx="180" cy="176" r="6" fill="#B87333"/>
+                  <text x="32" y="44" fill="rgba(230,231,232,0.55)" font-size="10" font-family="Inter, sans-serif" letter-spacing="1.6">MARCA &rarr; ATRAÇÃO &rarr; CONVERSÃO</text>
+                  <text x="32" y="328" fill="rgba(230,231,232,0.45)" font-size="10" font-family="Inter, sans-serif" letter-spacing="1.4">DEMANDA QUALIFICADA</text>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Painel 4: Tecnologia -->
+            <div class="pillar-panel" role="tabpanel" id="panel-tecnologia" aria-labelledby="tab-tecnologia" hidden>
+              <div class="panel-content">
+                <div class="panel-eyebrow">FRENTE 04 // TECNOLOGIA &amp; IA PARA EMPRESAS</div>
+                <h3>Tecnologia e inteligência artificial aplicadas à produtividade real</h3>
+                <p>
+                  Ajudamos sua empresa a escolher, integrar e extrair retorno real das ferramentas digitais, aplicando automações e soluções de inteligência artificial no atendimento, na rotina operacional e no apoio às decisões.
+                </p>
+
+                <div class="deliverables-grid">
+                  <div class="deliverable">
+                    <span class="deliv-dot deliv-dot--copper" aria-hidden="true"></span>
+                    <div>
+                      <strong>IA Aplicada ao Negócio</strong>
+                      <span>Implementação prática de assistentes, automação de atendimento e uso seguro de IA pela equipe.</span>
+                    </div>
+                  </div>
+                  <div class="deliverable">
+                    <span class="deliv-dot deliv-dot--copper" aria-hidden="true"></span>
+                    <div>
+                      <strong>Automação de Rotinas &amp; Fluxos</strong>
+                      <span>Integração entre canais, atendimento, planilhas e sistemas internos para reduzir trabalho manual.</span>
+                    </div>
+                  </div>
+                  <div class="deliverable">
+                    <span class="deliv-dot deliv-dot--copper" aria-hidden="true"></span>
+                    <div>
+                      <strong>Diagnóstico de Sistemas &amp; Ferramentas</strong>
+                      <span>Avaliação de CRMs, ERPs e plataformas para eliminar gastos redundantes e gargalos técnicos.</span>
+                    </div>
+                  </div>
+                  <div class="deliverable">
+                    <span class="deliv-dot deliv-dot--copper" aria-hidden="true"></span>
+                    <div>
+                      <strong>Painéis &amp; Organização de Dados</strong>
+                      <span>Visualização clara de indicadores de vendas, finanças e operação para decidir com velocidade.</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="panel-meta-row">
+                  <div><span>Formato</span><strong>Consultoria &amp; implementação assistida</strong></div>
+                  <div><span>Público</span><strong>Gestão, Operação &amp; TI</strong></div>
+                  <a href="#contato" class="text-link" data-prefill-pillar="Tecnologia & Digital">Conversar sobre esta frente &rarr;</a>
+                </div>
+              </div>
+
+              <div class="panel-schematic" aria-hidden="true">
+                <svg viewBox="0 0 360 360" fill="none" class="schematic-svg">
+                  <rect x="20" y="20" width="320" height="320" stroke="rgba(255,255,255,0.1)"/>
+                  <path class="schematic-path" d="M44 96 C120 96, 140 180, 210 180 C250 180, 276 116, 316 116" stroke="#149FA0" stroke-width="1.8"/>
+                  <path class="schematic-path schematic-path--delay" d="M44 180 C128 180, 148 180, 210 180 C264 180, 278 180, 316 180" stroke="rgba(230,231,232,0.55)" stroke-width="1.4"/>
+                  <path class="schematic-path" d="M44 264 C120 264, 140 180, 210 180 C250 180, 276 244, 316 244" stroke="#B87333" stroke-width="1.8"/>
+                  <circle cx="44" cy="96" r="4" fill="#149FA0"/>
+                  <circle cx="44" cy="180" r="4" fill="#E6E7E8"/>
+                  <circle cx="44" cy="264" r="4" fill="#B87333"/>
+                  <circle cx="210" cy="180" r="14" fill="#0A2C3F" stroke="#149FA0" stroke-width="1.8"/>
+                  <circle cx="210" cy="180" r="4.5" fill="#B87333"/>
+                  <text x="32" y="44" fill="rgba(230,231,232,0.55)" font-size="10" font-family="Inter, sans-serif" letter-spacing="1.6">CANAIS &rarr; AUTOMAÇÃO &rarr; CLAREZA</text>
+                  <text x="32" y="328" fill="rgba(230,231,232,0.45)" font-size="10" font-family="Inter, sans-serif" letter-spacing="1.4">TECNOLOGIA A SERVIÇO DO NEGÓCIO</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SEÇÃO 03 — SIMULADOR INTERATIVO: RADAR ARKON
+         ===================================================== -->
+    <section class="section section--navy" id="simulador" aria-labelledby="simulador-heading">
+      <div class="container">
+        <div class="section-header-rule section-header-rule--dark">
+          <span class="section-index">03 / DIAGNÓSTICO INTERATIVO</span>
+          <span class="section-meta">RADAR DE MATURIDADE EMPRESARIAL</span>
+        </div>
+
+        <div class="section-intro-split reveal">
+          <h2 id="simulador-heading" class="section-title section-title--light">
+            Descubra onde estão as maiores oportunidades de evolução do seu negócio.
+          </h2>
+          <p class="section-sub section-sub--light">
+            Ajuste os pontos abaixo conforme o momento atual da sua empresa para visualizar um mapa rápido de maturidade e uma trilha inicial de prioridades.
+          </p>
+        </div>
+
+        <div class="simulator-grid reveal">
+          <!-- Controles interativos -->
+          <div class="sim-controls">
+            <div class="sim-group">
+              <span class="sim-label" id="label-momento">Momento atual da empresa</span>
+              <div class="segmented-control" role="radiogroup" aria-labelledby="label-momento">
+                <button type="button" class="seg-btn" role="radio" aria-checked="false" data-stage="inicial">Estruturação</button>
+                <button type="button" class="seg-btn is-active" role="radio" aria-checked="true" data-stage="crescimento">Em Crescimento</button>
+                <button type="button" class="seg-btn" role="radio" aria-checked="false" data-stage="consolidada">Consolidada</button>
+                <button type="button" class="seg-btn" role="radio" aria-checked="false" data-stage="expansao">Em Expansão</button>
+              </div>
+            </div>
+
+            <div class="sim-group">
+              <span class="sim-label" id="label-foco">Frente prioritária hoje</span>
+              <div class="segmented-control segmented-control--2col" role="radiogroup" aria-labelledby="label-foco">
+                <button type="button" class="seg-btn is-active" role="radio" aria-checked="true" data-focus="estrategia">Estratégia &amp; Direção</button>
+                <button type="button" class="seg-btn" role="radio" aria-checked="false" data-focus="processos">Processos &amp; Rotina</button>
+                <button type="button" class="seg-btn" role="radio" aria-checked="false" data-focus="marketing">Marketing &amp; Vendas</button>
+                <button type="button" class="seg-btn" role="radio" aria-checked="false" data-focus="tecnologia">Tecnologia &amp; Digital</button>
+              </div>
+            </div>
+
+            <div class="sim-sliders">
+              <div class="slider-field">
+                <div class="slider-head">
+                  <label for="slider-est">Clareza estratégica, metas e visão financeira</label>
+                  <output id="out-est" for="slider-est">5 / 10</output>
+                </div>
+                <input type="range" id="slider-est" min="1" max="10" value="5" step="1">
+                <div class="slider-scale" aria-hidden="true"><span>Pouco definido</span><span>Bem estruturado</span></div>
+              </div>
+
+              <div class="slider-field">
+                <div class="slider-head">
+                  <label for="slider-proc">Organização de processos e rotina da equipe</label>
+                  <output id="out-proc" for="slider-proc">4 / 10</output>
+                </div>
+                <input type="range" id="slider-proc" min="1" max="10" value="4" step="1">
+                <div class="slider-scale" aria-hidden="true"><span>Informal</span><span>Padronizado</span></div>
+              </div>
+
+              <div class="slider-field">
+                <div class="slider-head">
+                  <label for="slider-mkt">Posicionamento, marketing e presença digital</label>
+                  <output id="out-mkt" for="slider-mkt">4 / 10</output>
+                </div>
+                <input type="range" id="slider-mkt" min="1" max="10" value="4" step="1">
+                <div class="slider-scale" aria-hidden="true"><span>Pontual</span><span>Consistente</span></div>
+              </div>
+
+              <div class="slider-field">
+                <div class="slider-head">
+                  <label for="slider-tech">Uso de tecnologia, sistemas e automação</label>
+                  <output id="out-tech" for="slider-tech">3 / 10</output>
+                </div>
+                <input type="range" id="slider-tech" min="1" max="10" value="3" step="1">
+                <div class="slider-scale" aria-hidden="true"><span>Manual</span><span>Integrado</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Painel de resultado em tempo real + Radar SVG dinâmico -->
+          <div class="sim-output" aria-live="polite">
+            <div class="sim-output-top">
+              <div class="radar-wrap">
+                <svg viewBox="-38 0 356 248" class="radar-svg" role="img" aria-label="Gráfico comparativo de maturidade atual versus meta orientada pela Arkon">
+                  <!-- Grade pentagonal de referência -->
+                  <polygon points="140,28 232,95 197,204 83,204 48,95" fill="none" stroke="rgba(230,231,232,0.12)" stroke-width="1"/>
+                  <polygon points="140,56 205,103 180,180 100,180 75,103" fill="none" stroke="rgba(230,231,232,0.10)" stroke-width="1"/>
+                  <polygon points="140,84 178,112 164,156 116,156 102,112" fill="none" stroke="rgba(230,231,232,0.08)" stroke-width="1"/>
+                  <!-- Eixos -->
+                  <line x1="140" y1="126" x2="140" y2="28" stroke="rgba(230,231,232,0.1)"/>
+                  <line x1="140" y1="126" x2="232" y2="95" stroke="rgba(230,231,232,0.1)"/>
+                  <line x1="140" y1="126" x2="197" y2="204" stroke="rgba(230,231,232,0.1)"/>
+                  <line x1="140" y1="126" x2="83" y2="204" stroke="rgba(230,231,232,0.1)"/>
+                  <line x1="140" y1="126" x2="48" y2="95" stroke="rgba(230,231,232,0.1)"/>
+
+                  <!-- Polígono Meta Orientada -->
+                  <polygon id="radar-target" points="140,40 218,100 188,194 92,194 62,100" fill="rgba(20,159,160,0.18)" stroke="#149FA0" stroke-width="1.8"/>
+                  <!-- Polígono Cenário Atual -->
+                  <polygon id="radar-current" points="140,86 184,112 162,158 112,158 104,114" fill="rgba(184,115,51,0.22)" stroke="#B87333" stroke-width="1.8"/>
+
+                  <!-- Rótulos dos eixos -->
+                  <text x="140" y="16" text-anchor="middle" fill="#E6E7E8" font-size="9.2" font-family="Inter, sans-serif" letter-spacing="0.8">ESTRATÉGIA</text>
+                  <text x="242" y="96" text-anchor="start" fill="#E6E7E8" font-size="9.2" font-family="Inter, sans-serif" letter-spacing="0.8">PROCESSOS</text>
+                  <text x="206" y="222" text-anchor="middle" fill="#E6E7E8" font-size="9.2" font-family="Inter, sans-serif" letter-spacing="0.8">TECNOLOGIA</text>
+                  <text x="74" y="222" text-anchor="middle" fill="#E6E7E8" font-size="9.2" font-family="Inter, sans-serif" letter-spacing="0.8">MARKETING</text>
+                  <text x="38" y="96" text-anchor="end" fill="#E6E7E8" font-size="9.2" font-family="Inter, sans-serif" letter-spacing="0.8">GESTÃO</text>
+                </svg>
+
+                <div class="radar-legend">
+                  <span><i class="swatch swatch--copper" aria-hidden="true"></i> Cenário Atual</span>
+                  <span><i class="swatch swatch--teal" aria-hidden="true"></i> Meta de Evolução</span>
+                </div>
+              </div>
+
+              <div class="sim-kpis">
+                <div class="sim-kpi-box">
+                  <span class="sim-kpi-label">Índice de Maturidade</span>
+                  <strong class="sim-kpi-val" id="res-index">40 / 100</strong>
+                  <span class="sim-kpi-note" id="res-stage">Momento: Operação em Estruturação</span>
+                </div>
+                <div class="sim-kpi-box">
+                  <span class="sim-kpi-label">Alavanca de Maior Impacto</span>
+                  <strong class="sim-kpi-val text-teal" id="res-lever">Tecnologia &amp; Rotina</strong>
+                  <span class="sim-kpi-note" id="res-lever-note">Ponto de maior espaço imediato de ganho</span>
+                </div>
+                <div class="sim-kpi-box">
+                  <span class="sim-kpi-label">Ciclo Inicial Sugerido</span>
+                  <strong class="sim-kpi-val text-copper" id="res-horizon">60 a 90 dias</strong>
+                  <span class="sim-kpi-note">Diagnóstico + primeiras entregas práticas</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="sim-track">
+              <div class="sim-track-head">
+                <span class="track-badge">TRILHA INICIAL SUGERIDA</span>
+                <h3 id="res-track-title">Plano de Direção Estratégica &amp; Prioridades</h3>
+              </div>
+              <ul class="sim-track-steps" id="res-track-steps">
+                <li>Mapeamento de metas prioritárias e definição dos indicadores centrais do negócio</li>
+                <li>Alinhamento entre oferta, precificação e rotina de acompanhamento da liderança</li>
+                <li>Plano trimestral objetivo com responsáveis e entregáveis claros</li>
+              </ul>
+              <div class="sim-track-footer">
+                <span class="sim-disclaimer">* Leitura orientativa para aprofundarmos juntos na conversa inicial.</span>
+                <button type="button" class="btn btn-copper" id="transfer-diagnostic-btn">
+                  <span>Anexar Diagnóstico à Conversa</span>
+                  <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
+                    <path d="M2.5 7.5H12.5M12.5 7.5L8 3M12.5 7.5L8 12" stroke="currentColor" stroke-width="1.5"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SEÇÃO 04 — CENÁRIOS & SOLUÇÕES (COM <dialog> NATIVO)
+         ===================================================== -->
+    <section class="section section--alabaster" id="cenarios" aria-labelledby="cenarios-heading">
+      <div class="container">
+        <div class="section-header-rule">
+          <span class="section-index">04 / CENÁRIOS &amp; SOLUÇÕES</span>
+          <span class="section-meta">ONDE A ARKON GERA IMPACTO</span>
+        </div>
+
+        <div class="section-intro-split reveal">
+          <h2 id="cenarios-heading" class="section-title">
+            Desafios reais de negócios que ajudamos a estruturar do diagnóstico à prática.
+          </h2>
+          <p class="section-sub">
+            Cada empresa vive um momento próprio. Explore abaixo os cenários mais comuns em que atuamos e veja como desenhamos o plano de ação.
+          </p>
+        </div>
+
+        <!-- Índice de cenários empresariais -->
+        <div class="dossiers-list reveal">
+          <article class="dossier-row">
+            <div class="dossier-meta">
+              <span class="dossier-code">CENÁRIO 01</span>
+              <span class="dossier-sector">Estratégia &amp; Crescimento</span>
+            </div>
+            <div class="dossier-main">
+              <h3>Empresa em crescimento que precisa profissionalizar metas, prioridades e rotina de gestão</h3>
+              <p>Quando o faturamento avança, mas as decisões continuam centralizadas nos sócios e sem indicadores claros para orientar os próximos passos.</p>
+            </div>
+            <div class="dossier-metric">
+              <strong>Direção</strong>
+              <span>Planejamento &amp; KPIs essenciais</span>
+            </div>
+            <div class="dossier-action">
+              <button type="button" class="btn-outline-sm" data-open-case="cenario-estrategia">
+                Ver Escopo
+              </button>
+            </div>
+          </article>
+
+          <article class="dossier-row">
+            <div class="dossier-meta">
+              <span class="dossier-code">CENÁRIO 02</span>
+              <span class="dossier-sector">Processos &amp; Eficiência</span>
+            </div>
+            <div class="dossier-main">
+              <h3>Operação sobrecarregada por retrabalho, falhas de comunicação e rotinas informais</h3>
+              <p>Mapeamento e padronização dos fluxos críticos para que a equipe produza com consistência, menos ruído e mais previsibilidade.</p>
+            </div>
+            <div class="dossier-metric">
+              <strong>Fluidez</strong>
+              <span>Fluxos claros &amp; playbooks</span>
+            </div>
+            <div class="dossier-action">
+              <button type="button" class="btn-outline-sm" data-open-case="cenario-processos">
+                Ver Escopo
+              </button>
+            </div>
+          </article>
+
+          <article class="dossier-row">
+            <div class="dossier-meta">
+              <span class="dossier-code">CENÁRIO 03</span>
+              <span class="dossier-sector">Marketing &amp; Comercial</span>
+            </div>
+            <div class="dossier-main">
+              <h3>Marca com bom produto ou serviço, mas sem posicionamento claro nem funil previsível</h3>
+              <p>Estruturação da comunicação, canais digitais e jornada de vendas para atrair clientes mais qualificados e elevar a conversão.</p>
+            </div>
+            <div class="dossier-metric">
+              <strong>Demanda</strong>
+              <span>Posicionamento &amp; conversão</span>
+            </div>
+            <div class="dossier-action">
+              <button type="button" class="btn-outline-sm" data-open-case="cenario-marketing">
+                Ver Escopo
+              </button>
+            </div>
+          </article>
+
+          <article class="dossier-row">
+            <div class="dossier-meta">
+              <span class="dossier-code">CENÁRIO 04</span>
+              <span class="dossier-sector">Tecnologia &amp; Modernização</span>
+            </div>
+            <div class="dossier-main">
+              <h3>Negócio travado em controles manuais, sistemas desconectados e baixa maturidade digital</h3>
+              <p>Seleção e integração de ferramentas, automação de tarefas repetitivas e adoção prática de inteligência artificial para ganhar escala e velocidade.</p>
+            </div>
+            <div class="dossier-metric">
+              <strong>Escala</strong>
+              <span>Automação &amp; integração</span>
+            </div>
+            <div class="dossier-action">
+              <button type="button" class="btn-outline-sm" data-open-case="cenario-tecnologia">
+                Ver Escopo
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SEÇÃO 05 — COMO TRABALHAMOS (4 FASES INTERATIVAS)
+         ===================================================== -->
+    <section class="section section--white" id="metodo" aria-labelledby="metodo-heading">
+      <div class="container">
+        <div class="section-header-rule">
+          <span class="section-index">05 / COMO TRABALHAMOS</span>
+          <span class="section-meta">MÉTODO EM QUATRO ETAPAS</span>
+        </div>
+
+        <div class="section-intro-split reveal">
+          <h2 id="metodo-heading" class="section-title">
+            Um percurso objetivo em quatro fases, do diagnóstico inicial à autonomia.
+          </h2>
+          <p class="section-sub">
+            Trabalhamos com transparência em cada etapa, entregas claras e adaptação total à rotina e ao porte da sua empresa.
+          </p>
+        </div>
+
+        <div class="method-grid reveal">
+          <article class="method-card is-highlighted" data-phase="1" tabindex="0">
+            <div class="method-head">
+              <span class="method-num">01</span>
+              <span class="method-time">Fase Inicial</span>
+            </div>
+            <h3>Imersão &amp; Diagnóstico</h3>
+            <p>Entendimento profundo do modelo de negócio, entrevistas com lideranças e mapeamento dos principais gargalos e oportunidades.</p>
+            <ul class="method-outputs">
+              <li>Leitura clara do cenário atual</li>
+              <li>Mapa de gargalos e prioridades</li>
+              <li>Ações rápidas de impacto imediato</li>
+            </ul>
+          </article>
+
+          <article class="method-card" data-phase="2" tabindex="0">
+            <div class="method-head">
+              <span class="method-num">02</span>
+              <span class="method-time">Desenho</span>
+            </div>
+            <h3>Plano de Ação</h3>
+            <p>Definição da estratégia, redesenho dos processos prioritários, diretrizes de marketing e escolha das tecnologias adequadas.</p>
+            <ul class="method-outputs">
+              <li>Metas e indicadores objetivos</li>
+              <li>Fluxos e papéis reorganizados</li>
+              <li>Cronograma prático de execução</li>
+            </ul>
+          </article>
+
+          <article class="method-card" data-phase="3" tabindex="0">
+            <div class="method-head">
+              <span class="method-num">03</span>
+              <span class="method-time">Implantação</span>
+            </div>
+            <h3>Execução Assistida</h3>
+            <p>Acompanhamento próximo na colocação do plano em prática, ajustes de rota em tempo real e apoio direto às equipes envolvidas.</p>
+            <ul class="method-outputs">
+              <li>Implementação de ferramentas e rotinas</li>
+              <li>Reuniões objetivas de acompanhamento</li>
+              <li>Medição contínua de evolução</li>
+            </ul>
+          </article>
+
+          <article class="method-card" data-phase="4" tabindex="0">
+            <div class="method-head">
+              <span class="method-num">04</span>
+              <span class="method-time">Consolidação</span>
+            </div>
+            <h3>Autonomia &amp; Evolução</h3>
+            <p>Documentação simples, capacitação das lideranças internas e transição estruturada para que a empresa sustente o novo patamar.</p>
+            <ul class="method-outputs">
+              <li>Playbooks e guias práticos</li>
+              <li>Equipe preparada para operar</li>
+              <li>Acompanhamento consultivo opcional</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SEÇÃO 06 — PERGUNTAS FREQUENTES (ACCORDION NATIVO)
+         ===================================================== -->
+    <section class="section section--alabaster" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header-rule">
+          <span class="section-index">06 / DÚVIDAS COMUNS</span>
+          <span class="section-meta">TRANSPARÊNCIA DESDE O PRIMEIRO CONTATO</span>
+        </div>
+
+        <div class="faq-layout reveal">
+          <div class="faq-intro">
+            <h2 id="faq-heading" class="section-title">
+              Perguntas que costumam surgir antes de iniciarmos um projeto.
+            </h2>
+            <p class="section-sub">
+              Respostas diretas sobre escopo, formato de atendimento, prazos e como adaptamos a consultoria à realidade da sua empresa.
+            </p>
+            <button type="button" class="btn-outline-sm faq-toggle-all" id="faq-toggle-all" aria-expanded="false">
+              <span class="label-expand">Expandir todas as respostas</span>
+              <span class="label-collapse">Recolher todas as respostas</span>
+            </button>
+          </div>
+
+          <div class="accordion" id="arkon-faq-accordion">
+            <details open>
+              <summary>Posso contratar a Arkon para apenas uma frente, como Marketing ou Processos?</summary>
+              <div class="details-body">
+                <p>Sim. Embora enxerguemos o negócio de forma integrada, cada projeto é moldado conforme a sua prioridade atual. Podemos atuar de forma focada em estratégia, processos, marketing ou tecnologia, ou combinar frentes em um plano gradual.</p>
+              </div>
+            </details>
+
+            <details>
+              <summary>Para quais portes de empresa a consultoria é indicada?</summary>
+              <div class="details-body">
+                <p>Atendemos negócios em estruturação, pequenas e médias empresas em fase de crescimento e operações que buscam profissionalizar sua gestão, organizar processos, fortalecer o marketing ou modernizar o uso de tecnologia.</p>
+              </div>
+            </details>
+
+            <details>
+              <summary>Como funciona a primeira conversa de diagnóstico?</summary>
+              <div class="details-body">
+                <p>É uma reunião objetiva para ouvir o seu momento, entender os principais desafios e objetivos e avaliar como a Arkon pode contribuir. A partir dessa conversa, apresentamos uma proposta clara com escopo, etapas e prazos, sem compromisso.</p>
+              </div>
+            </details>
+
+            <details>
+              <summary>A Arkon ajuda empresas a implementar Inteligência Artificial na prática?</summary>
+              <div class="details-body">
+                <p>Sim. Atuamos na aplicação prática de IA voltada para ganho real de produtividade: automação de rotinas, organização de informações, apoio ao atendimento e capacitação da equipe para usar ferramentas de IA com segurança no dia a dia.</p>
+              </div>
+            </details>
+
+            <details>
+              <summary>A Arkon atende apenas em Recife ou também em outras regiões?</summary>
+              <div class="details-body">
+                <p>Nossa base está em Recife, Pernambuco, com atendimento presencial na região metropolitana e formato remoto estruturado para empresas de todo o Brasil.</p>
+              </div>
+            </details>
+
+            <details>
+              <summary>Como é tratada a confidencialidade das informações da minha empresa?</summary>
+              <div class="details-body">
+                <p>Todas as informações compartilhadas desde o primeiro contato são tratadas com sigilo absoluto. Quando necessário, formalizamos termo de confidencialidade (NDA) antes do aprofundamento técnico.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SEÇÃO 07 — CONTATO REAL & FORMULÁRIO ACESSÍVEL
+         ===================================================== -->
+    <section class="section section--navy section--contact" id="contato" aria-labelledby="contato-heading">
+      <div class="container">
+        <div class="section-header-rule section-header-rule--dark">
+          <span class="section-index">07 / INICIAR CONVERSA</span>
+          <span class="section-meta">ATENDIMENTO DIRETO</span>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h2 id="contato-heading" class="section-title section-title--light">
+              Vamos conversar sobre os próximos passos do seu negócio.
+            </h2>
+            <p class="contact-lead">
+              Agende uma conversa inicial objetiva para entendermos o cenário da sua empresa, mapear prioridades e desenhar um caminho prático de evolução.
+            </p>
+
+            <div class="contact-channels">
+              <div class="channel-item">
+                <span class="channel-label">E-mail</span>
+                <a href="mailto:arkon.consultoria.oficial@gmail.com">arkon.consultoria.oficial@gmail.com</a>
+              </div>
+              <div class="channel-item">
+                <span class="channel-label">WhatsApp &amp; Telefone</span>
+                <div class="channel-phone-row">
+                  <a href="https://wa.me/5581998370961?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20a%20Arkon%20Consultoria." target="_blank" rel="noopener noreferrer" class="channel-wa-link">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.9 11.9 0 0 0 5.78 1.48h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.43zm-8.46 18.34h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.22-3.73.98 1-3.64-.24-.37a9.85 9.85 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7.01c0 5.46-4.45 9.89-9.91 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+                    </svg>
+                    <span>(81) 99837-0961</span>
+                  </a>
+                  <span class="channel-pill">WhatsApp Direto</span>
+                </div>
+              </div>
+              <div class="channel-item">
+                <span class="channel-label">Localização</span>
+                <p>Recife, Pernambuco, Brasil &bull; Atendimento presencial e remoto</p>
+              </div>
+            </div>
+
+            <!-- Selo dinâmico quando o usuário anexa o diagnóstico do simulador -->
+            <div class="attached-diagnostic" id="attached-diagnostic" hidden>
+              <div class="attached-head">
+                <span class="dot dot--teal" aria-hidden="true"></span>
+                <strong>Diagnóstico do Radar Anexado</strong>
+                <button type="button" class="clear-diag-btn" id="clear-diagnostic-btn">Remover</button>
+              </div>
+              <p id="attached-diagnostic-summary"></p>
+            </div>
+          </div>
+
+          <div class="contact-form-card reveal">
+            <form id="consultation-form" class="arkon-form" novalidate>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="nome">Nome completo <span class="req" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    required
+                    minlength="3"
+                    autocomplete="name"
+                    placeholder="Seu nome"
+                    data-error="nome-error"
+                  >
+                  <div id="nome-error" class="error-msg">
+                    <span role="img" aria-label="Erro">!</span> Informe seu nome completo (mínimo de 3 caracteres).
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="cargo">Cargo / Função <span class="req" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="cargo"
+                    name="cargo"
+                    required
+                    autocomplete="organization-title"
+                    placeholder="Ex.: Sócio, Diretor, Gestor"
+                    data-error="cargo-error"
+                  >
+                  <div id="cargo-error" class="error-msg">
+                    <span role="img" aria-label="Erro">!</span> Informe seu cargo ou papel na empresa.
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="email">E-mail <span class="req" aria-hidden="true">*</span></label>
+                  <span id="email-hint" class="field-hint">Formato: voce@empresa.com.br</span>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    autocomplete="email"
+                    placeholder="voce@empresa.com.br"
+                    aria-describedby="email-hint"
+                    data-error="email-error"
+                  >
+                  <div id="email-error" class="error-msg">
+                    <span role="img" aria-label="Erro">!</span> Digite um endereço de e-mail válido.
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="empresa">Empresa <span class="req" aria-hidden="true">*</span></label>
+                  <span id="empresa-hint" class="field-hint">Nome da empresa ou projeto</span>
+                  <input
+                    type="text"
+                    id="empresa"
+                    name="empresa"
+                    required
+                    autocomplete="organization"
+                    placeholder="Nome da sua empresa"
+                    aria-describedby="empresa-hint"
+                    data-error="empresa-error"
+                  >
+                  <div id="empresa-error" class="error-msg">
+                    <span role="img" aria-label="Erro">!</span> Informe o nome da sua empresa.
+                  </div>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="frente">Frente prioritária de interesse <span class="req" aria-hidden="true">*</span></label>
+                <select id="frente" name="frente" required data-error="frente-error">
+                  <option value="">Selecione uma frente de atuação</option>
+                  <option value="Estratégia Empresarial">Estratégia Empresarial (Direcionamento, Metas &amp; Expansão)</option>
+                  <option value="Processos & Gestão">Processos &amp; Gestão (Organização, Fluxos &amp; Eficiência)</option>
+                  <option value="Marketing & Posicionamento">Marketing &amp; Posicionamento (Marca, Canais &amp; Comercial)</option>
+                  <option value="Tecnologia & Digital">Tecnologia &amp; Digital (Ferramentas, Automação &amp; Dados)</option>
+                  <option value="Consultoria Integrada">Atuação Integrada (Múltiplas Frentes)</option>
+                </select>
+                <div id="frente-error" class="error-msg">
+                  <span role="img" aria-label="Erro">!</span> Selecione a frente mais próxima da sua demanda atual.
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="contexto">Breve contexto do desafio</label>
+                <span id="contexto-hint" class="field-hint">Opcional: conte o principal objetivo ou desafio da empresa neste momento.</span>
+                <textarea
+                  id="contexto"
+                  name="contexto"
+                  rows="4"
+                  placeholder="Ex.: Queremos organizar os processos internos, alinhar a estratégia de marketing e integrar nossas ferramentas..."
+                  aria-describedby="contexto-hint"
+                ></textarea>
+              </div>
+
+              <input type="hidden" id="diagnostico-payload" name="diagnostico_payload" value="">
+
+              <div class="form-footer">
+                <p class="lgpd-note">
+                  Suas informações são confidenciais e usadas apenas para retornarmos o seu contato.
+                </p>
+                <button type="submit" class="btn btn-primary btn-submit">
+                  <span>Agendar Reunião</span>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5"/>
+                  </svg>
+                </button>
+              </div>
+            </form>
+
+            <!-- Estado de confirmação pós-envio -->
+            <div class="form-success" id="form-success" hidden tabindex="-1">
+              <span class="success-code">SOLICITAÇÃO REGISTRADA</span>
+              <h3>Briefing pronto para atendimento.</h3>
+              <p id="form-success-text"></p>
+              <div class="success-summary" id="form-success-summary"></div>
+              <div class="success-actions">
+                <a href="#" class="btn btn-primary" id="send-whatsapp-btn" target="_blank" rel="noopener noreferrer">Enviar via WhatsApp</a>
+                <button type="button" class="btn btn-ghost" id="copy-briefing-btn">Copiar resumo</button>
+                <button type="button" class="btn btn-copper" id="reset-form-btn">Nova mensagem</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================
+       RODAPÉ INSTITUCIONAL
+       ===================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg class="brand-wordmark brand-wordmark--footer" viewBox="0 0 256 48" width="176" height="33" role="img" aria-label="ARKON">
+            <path fill="url(#arkon-grad-dark)" fill-rule="evenodd" d="M2 44 L19.8 4 H26.2 L44 44 H37.8 L33.4 33.8 H12.6 L8.2 44 Z M14.9 28.4 H31.1 L23 9.8 Z"/>
+            <path fill="url(#arkon-grad-dark)" fill-rule="evenodd" d="M56 4 H77.5 C87.8 4 93.2 9.2 93.2 16.8 C93.2 22.8 89.6 27.2 82.8 28.6 L94.2 44 H87.1 L76.6 29.4 H61.8 V44 H56 Z M61.8 9.4 V24.2 H77.2 C83.8 24.2 87.3 21.4 87.3 16.8 C87.3 12.1 83.8 9.4 77.2 9.4 Z"/>
+            <path fill="url(#arkon-grad-dark)" d="M108 4 H113.8 V44 H108 Z M115.2 24 L138.2 4 H146.2 L123.2 24 L147.2 44 H139.0 L115.2 24 Z"/>
+            <path fill="url(#arkon-grad-dark)" fill-rule="evenodd" d="M178 3.5 A21 20.5 0 1 0 178 44.5 A21 20.5 0 1 0 178 3.5 Z M178 9 A15.4 15 0 1 1 178 39 A15.4 15 0 1 1 178 9 Z"/>
+            <path fill="url(#arkon-grad-dark)" d="M214 4 H220.4 L247.8 34.4 V4 H253.6 V44 H247.4 L219.8 13.4 V44 H214 Z"/>
+          </svg>
+          <p class="footer-desc">
+            Consultoria empresarial voltada para estratégia, processos, marketing e tecnologia, com foco em clareza, organização e crescimento sustentável.
+          </p>
+        </div>
+
+        <div class="footer-nav-cols">
+          <div>
+            <h4>Navegação</h4>
+            <ul>
+              <li><a href="#tese">Nossa Visão</a></li>
+              <li><a href="#atuacao">Áreas de Atuação</a></li>
+              <li><a href="#simulador">Radar de Diagnóstico</a></li>
+              <li><a href="#cenarios">Cenários &amp; Soluções</a></li>
+              <li><a href="#metodo">Como Trabalhamos</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Frentes</h4>
+            <ul>
+              <li><a href="#atuacao" data-jump-pillar="estrategia">Estratégia</a></li>
+              <li><a href="#atuacao" data-jump-pillar="processos">Processos</a></li>
+              <li><a href="#atuacao" data-jump-pillar="marketing">Marketing</a></li>
+              <li><a href="#atuacao" data-jump-pillar="tecnologia">Tecnologia</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Contato</h4>
+            <ul>
+              <li><a href="mailto:arkon.consultoria.oficial@gmail.com">arkon.consultoria.oficial@gmail.com</a></li>
+              <li><a href="https://wa.me/5581998370961" target="_blank" rel="noopener noreferrer">(81) 99837-0961</a></li>
+              <li>Recife, Pernambuco, Brasil</li>
+              <li><a href="#contato">Agendar Reunião</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Arkon Consultoria. Todos os direitos reservados.</p>
+        <a href="#topo" class="back-to-top">Voltar ao topo &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================
+       MODAL NATIVO <dialog> PARA ESCOPO DE CENÁRIOS
+       ===================================================== -->
+  <dialog id="case-dialog" class="case-dialog" closedby="any" aria-labelledby="case-dialog-title">
+    <div class="case-dialog-inner">
+      <div class="case-dialog-bar">
+        <span class="case-dialog-code" id="case-dialog-code">CENÁRIO 01</span>
+        <form method="dialog">
+          <button type="submit" class="icon-close icon-close--light" aria-label="Fechar detalhes" autofocus>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <div class="case-dialog-body">
+        <p class="case-dialog-sector" id="case-dialog-sector"></p>
+        <h1 id="case-dialog-title" class="case-dialog-title"></h1>
+
+        <div class="case-dialog-kpis" id="case-dialog-kpis"></div>
+
+        <div class="case-dialog-columns">
+          <div>
+            <h2>Quando faz sentido</h2>
+            <p id="case-dialog-challenge"></p>
+
+            <h2>Como a Arkon atua</h2>
+            <ul id="case-dialog-actions" class="case-bullets"></ul>
+          </div>
+          <div class="case-dialog-sidebar">
+            <h2>Entregáveis Típicos</h2>
+            <ul id="case-dialog-artifacts" class="artifact-tags"></ul>
+
+            <div class="case-dialog-duration">
+              <span>Formato Sugerido</span>
+              <strong id="case-dialog-duration"></strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-dialog-footer">
+        <form method="dialog">
+          <button type="submit" value="close" class="btn-outline-sm">Fechar</button>
+        </form>
+        <button type="button" class="btn btn-primary" id="case-dialog-cta">
+          <span>Conversar sobre este cenário</span>
+          <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
+            <path d="M2.5 7.5H12.5M12.5 7.5L8 3M12.5 7.5L8 12" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Botão flutuante de WhatsApp no canto inferior direito -->
+  <a
+    href="https://wa.me/5581998370961?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Arkon%20Consultoria%20e%20gostaria%20de%20conversar."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Falar com a Arkon Consultoria no WhatsApp"
+  >
+    <span class="whatsapp-float-tooltip" aria-hidden="true">Falar no WhatsApp</span>
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.9 11.9 0 0 0 5.78 1.48h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.43zm-8.46 18.34h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.22-3.73.98 1-3.64-.24-.37a9.85 9.85 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7.01c0 5.46-4.45 9.89-9.91 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+  </a>
+
+  <script src="js/weave-canvas.js" defer></script>
+  <script src="js/matrix-canvas.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

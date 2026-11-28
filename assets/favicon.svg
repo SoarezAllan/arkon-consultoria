@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="32" fill="#0A2C3F"/>
+  <g transform="translate(7 25.5) scale(0.195)">
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M2 44 L19.8 4 H26.2 L44 44 H37.8 L33.4 33.8 H12.6 L8.2 44 Z M14.9 28.4 H31.1 L23 9.8 Z"/>
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M56 4 H77.5 C87.8 4 93.2 9.2 93.2 16.8 C93.2 22.8 89.6 27.2 82.8 28.6 L94.2 44 H87.1 L76.6 29.4 H61.8 V44 H56 Z M61.8 9.4 V24.2 H77.2 C83.8 24.2 87.3 21.4 87.3 16.8 C87.3 12.1 83.8 9.4 77.2 9.4 Z"/>
+    <path fill="#FFFFFF" d="M108 4 H113.8 V44 H108 Z M115.2 24 L138.2 4 H146.2 L123.2 24 L147.2 44 H139.0 L115.2 24 Z"/>
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M178 3.5 A21 20.5 0 1 0 178 44.5 A21 20.5 0 1 0 178 3.5 Z M178 9 A15.4 15 0 1 1 178 39 A15.4 15 0 1 1 178 9 Z"/>
+    <path fill="#B87333" d="M214 4 H220.4 L247.8 34.4 V4 H253.6 V44 H247.4 L219.8 13.4 V44 H214 Z"/>
+  </g>
+</svg>
